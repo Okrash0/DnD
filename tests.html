@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dice Logic — Tests</title>
+  <style>
+    body {
+      font-family: 'Courier New', monospace;
+      background: #0a0a0a;
+      color: #ccc;
+      padding: 2rem;
+      font-size: 14px;
+    }
+    h1 { color: #fff; margin-bottom: 0.5rem; }
+    #summary {
+      font-size: 1.3rem;
+      font-weight: bold;
+      margin: 1rem 0;
+    }
+    #summary.all-pass { color: #4caf50; }
+    #summary.has-fail  { color: #f44336; }
+    ul { list-style: none; padding: 0; }
+    li { padding: 2px 0; }
+    li.pass { color: #4caf50; }
+    li.fail { color: #f44336; }
+  </style>
+</head>
+<body>
+  <h1>Dice Logic — Unit Tests</h1>
+  <div id="summary"></div>
+  <ul id="results"></ul>
+  <script src="tests.js"></script>
+</body>
+</html>

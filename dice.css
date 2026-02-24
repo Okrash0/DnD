@@ -1,0 +1,155 @@
+/* ─── Theme variables ───────────────────────────────────────────────────────── */
+
+:root {
+  --bg-color    : #0a0a0a;
+  --text-color  : #ffffff;
+  --muted       : #575757;
+  --muted-hover : #bcbcbc;
+  --active      : #ffffff;
+}
+
+[data-theme="light"] {
+  --bg-color    : #ffffff;
+  --text-color  : #0a0a0a;
+  --muted       : #adadad;
+  --muted-hover : #7f7f7f;
+  --active      : #000000;
+}
+
+/* ─── Base ──────────────────────────────────────────────────────────────────── */
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-size: 25px;
+  user-select: none;
+  -webkit-user-select: none; /* Safari */
+  transition: background 2s ease-out;
+}
+
+::selection {
+  background: none;
+}
+
+/* ─── Layout ────────────────────────────────────────────────────────────────── */
+
+.container {
+  display: grid;
+  width: 100%;
+  grid-template-columns: minmax(95px, 8%) minmax(95px, 8%);
+}
+
+.text {
+  text-align: left;
+}
+
+/* ─── Dice buttons ──────────────────────────────────────────────────────────── */
+
+.butt {
+  margin: 3%;
+  box-sizing: content-box;
+  width: 50px;
+  height: auto;
+  padding: 12px 20px 10px;
+  border-radius: 28px;
+  border: solid 2px var(--muted);
+  cursor: pointer;
+  text-align: center;
+  font-size: 25px;
+  color: var(--muted);
+  background-color: transparent;
+  transition: background 0.5s ease-out, border-color 0.5s ease-out, color 0.5s ease-out;
+}
+
+.butt:hover {
+  color: var(--muted-hover);
+  border-color: var(--muted-hover);
+}
+
+.butt:active {
+  color: var(--active);
+  border-color: var(--active);
+}
+
+/* ─── Result text ───────────────────────────────────────────────────────────── */
+
+.textboi {
+  margin: 3%;
+  box-sizing: content-box;
+  width: 50px;
+  height: auto;
+  padding: 12px 20px 10px;
+  border-radius: 28px;
+  border: solid 2px transparent;
+}
+
+/* ─── Quantity selector ─────────────────────────────────────────────────────── */
+
+.val {
+  margin-top: 10px;
+  margin-left: 30px;
+  font-size: 20px;
+  width: 40px;
+  border-radius: 20px;
+  background-color: transparent;
+  color: var(--muted);
+  border-color: var(--muted);
+}
+
+.val:hover {
+  color: var(--text-color);
+  border-color: var(--text-color);
+}
+
+/* ─── Fixed UI controls (theme switcher, patch notes, close) ────────────────── */
+
+#themeD, #theme,
+#logD,   #log {
+  position: fixed;
+  text-decoration: none;
+  font-size: 12px;
+  text-align: center;
+  color: var(--muted);
+  box-sizing: content-box;
+  width: 50px;
+  height: auto;
+  padding: 10px 0 8px;
+  border-radius: 28px;
+  border: solid 1px var(--muted);
+  bottom: 4px;
+}
+
+#themeD, #theme {
+  right: 4px;
+}
+
+#logD, #log {
+  right: 60px;
+}
+
+#themeD:hover, #theme:hover,
+#logD:hover,   #log:hover {
+  color: var(--text-color);
+  border-color: var(--text-color);
+}
+
+#close {
+  position: fixed;
+  bottom: 48px;
+  right: 1px;
+  cursor: pointer;
+  background-color: transparent;
+  text-align: center;
+  box-sizing: content-box;
+  width: 17px;
+  height: auto;
+  padding: 0;
+  border-radius: 28px;
+  border: solid 1px var(--muted);
+  color: var(--muted);
+}
+
+#close:hover {
+  border-color: var(--text-color);
+  color: var(--text-color);
+}

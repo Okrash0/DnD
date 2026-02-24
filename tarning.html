@@ -1,69 +1,67 @@
 <!DOCTYPE html>
-<html>
+<html lang="sv">
 <head>
-    <title>Tärning</title>
-    <script language="javascript" type="text/javascript" src="Script.js"></script>
-    <link href="Style.css" type="text/css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Inconsolata|Raleway" rel="stylesheet">
-    <link rel="icon" href="d20-2699387_1920.png">
-    <link rel="shortcut icon" href="d20-2699387_1920.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tärning</title>
+  <link rel="stylesheet" href="dice.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inconsolata&family=Raleway&display=swap" rel="stylesheet">
+  <link rel="icon" href="d20-2699387_1920.png">
 </head>
 <body>
-  
-  <div class='container'>
-    
-    <div class='buttons'>
-      <p class='butt' id='butt20' onClick="d20()">D20</p>
-      
-      <p class='butt' onclick='d12()'>D12</p>
-      
-      <p class='butt' onclick='d10()'>D10</p>
-      
-      <p class='butt' onclick='d8()'>D8</p>
-      
-      <p class='butt' onClick="d6()">D6</p>
-      
-      <p class='butt' onclick='d4()'>D4</p>
-      
-      <select class="val" id="amount">
-    <option value="1">1</option>
-    <option value="2">2</option>
-    <option value="3">3</option>
-    <option value="4">4</option>
-    <option value="5">5</option>
-    <option value="6">6</option>
-    <option value="7">7</option>
-    <option value="8">8</option>
-    <option value="9">9</option>
-    <option value="10">10</option>
-    <option value="11">11</option>
-    <option value="12">12</option>
-    <option value="13">13</option> 
-    <option value="14">14</option>
-    <option value="15">15</option>
-    <option value="16">16</option>
-    <option value="17">17</option>
-    <option value="18">18</option>
-    <option value="19">19</option>
-    <option value="20">20</option>        
-  </select>
+
+  <div class="container">
+
+    <div class="buttons">
+      <p class="butt" id="butt20" onclick="d20()" role="button" tabindex="0" aria-label="Roll D20">D20</p>
+      <p class="butt" onclick="d12()" role="button" tabindex="0" aria-label="Roll D12">D12</p>
+      <p class="butt" onclick="d10()" role="button" tabindex="0" aria-label="Roll D10">D10</p>
+      <p class="butt" onclick="d8()"  role="button" tabindex="0" aria-label="Roll D8">D8</p>
+      <p class="butt" onclick="d6()"  role="button" tabindex="0" aria-label="Roll D6">D6</p>
+      <p class="butt" onclick="d4()"  role="button" tabindex="0" aria-label="Roll D4">D4</p>
+
+      <select class="val" id="amount" aria-label="Number of dice">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="13">13</option>
+        <option value="14">14</option>
+        <option value="15">15</option>
+        <option value="16">16</option>
+        <option value="17">17</option>
+        <option value="18">18</option>
+        <option value="19">19</option>
+        <option value="20">20</option>
+      </select>
     </div>
-    
-    <div class='text'>
-      <p class='textboi' id='dice20'>0</p>
-      <p class='textboi' id='dice12'>0</p>
-      <p class='textboi' id='dice10'>0</p>
-      <p class='textboi' id='dice8'>0</p>
-      <p class='textboi' id='dice6'>0</p>
-      <p class='textboi' id='dice4'>0</p>
+
+    <div class="text">
+      <p class="textboi" id="dice20">0</p>
+      <p class="textboi" id="dice12">0</p>
+      <p class="textboi" id="dice10">0</p>
+      <p class="textboi" id="dice8">0</p>
+      <p class="textboi" id="dice6">0</p>
+      <p class="textboi" id="dice4">0</p>
     </div>
-    
+
   </div>
-  
-  <div id='change'>
-    <button id='close' onclick='closeTheme()'>X</button>
-    <a id='themeD' href='https://okrash0.github.io/DnD/tarning2.html'>Light Theme</a>
-    <a id='logD' target='_blank' href='https://okrash0.github.io/DnD/patchNotes.html'>Patch <br> Notes</a>  
+
+  <div id="change">
+    <button id="close" onclick="closeTheme()" aria-label="Close menu">X</button>
+    <a id="themeD" href="https://okrash0.github.io/DnD/tarning2.html">Light Theme</a>
+    <a id="logD" target="_blank" href="https://okrash0.github.io/DnD/patchNotes.html">Patch<br>Notes</a>
   </div>
+
+  <script src="dice.js"></script>
 </body>
 </html>
